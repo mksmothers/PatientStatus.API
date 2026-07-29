@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PatientStatusController",
+    "Method": "GetAll",
+    "RelativePath": "api/PatientStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PatientStatusController",
+    "Method": "UpdatePatient",
+    "RelativePath": "api/PatientStatus/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updated",
+        "Type": "PatientStatus.API.PersonRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

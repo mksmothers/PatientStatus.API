@@ -1,0 +1,14 @@
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.csproj.AssemblyReference.cache
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.AssemblyInfoInputs.cache
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.AssemblyInfo.cs
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.csproj.CoreCompileInputs.cache
+C:\code\PatientStatus\PatientStatus.Repo\bin\Debug\net10.0\PatientStatus.Repo.deps.json
+C:\code\PatientStatus\PatientStatus.Repo\bin\Debug\net10.0\PatientStatus.Repo.runtimeconfig.json
+C:\code\PatientStatus\PatientStatus.Repo\bin\Debug\net10.0\PatientStatus.Repo.dll
+C:\code\PatientStatus\PatientStatus.Repo\bin\Debug\net10.0\PatientStatus.Repo.pdb
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.dll
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\refint\PatientStatus.Repo.dll
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.pdb
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\PatientStatus.Repo.genruntimeconfig.cache
+C:\code\PatientStatus\PatientStatus.Repo\obj\Debug\net10.0\ref\PatientStatus.Repo.dll

@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\PatientStatus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B12AC3D9-6A0A-4BE9-A34C-7FC2C9A4446D}|PatientStatus.Repo\\PatientStatus.Repo.csproj|c:\\code\\patientstatus\\patientstatus.repo\\patientstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12AC3D9-6A0A-4BE9-A34C-7FC2C9A4446D}|PatientStatus.Repo\\PatientStatus.Repo.csproj|solutionrelative:patientstatus.repo\\patientstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D771C503-12E8-4B86-B2E5-E67B5F73C8A7}|PatientStatus.API\\PatientStatus.API.csproj|c:\\code\\patientstatus\\patientstatus.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D771C503-12E8-4B86-B2E5-E67B5F73C8A7}|PatientStatus.API\\PatientStatus.API.csproj|solutionrelative:patientstatus.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D771C503-12E8-4B86-B2E5-E67B5F73C8A7}|PatientStatus.API\\PatientStatus.API.csproj|c:\\code\\patientstatus\\patientstatus.api\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D771C503-12E8-4B86-B2E5-E67B5F73C8A7}|PatientStatus.API\\PatientStatus.API.csproj|solutionrelative:patientstatus.api\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D771C503-12E8-4B86-B2E5-E67B5F73C8A7}|PatientStatus.API\\PatientStatus.API.csproj|c:\\code\\patientstatus\\patientstatus.api\\personrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D771C503-12E8-4B86-B2E5-E67B5F73C8A7}|PatientStatus.API\\PatientStatus.API.csproj|solutionrelative:patientstatus.api\\personrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12AC3D9-6A0A-4BE9-A34C-7FC2C9A4446D}|PatientStatus.Repo\\PatientStatus.Repo.csproj|c:\\code\\patientstatus\\patientstatus.repo\\ipatientstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12AC3D9-6A0A-4BE9-A34C-7FC2C9A4446D}|PatientStatus.Repo\\PatientStatus.Repo.csproj|solutionrelative:patientstatus.repo\\ipatientstatusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F03EB286-F215-4A1A-9403-82239524781F}|PatientStatus.Infrastructure\\PatientStatus.Infrastructure.csproj|c:\\code\\patientstatus\\patientstatus.infrastructure\\ipatientstatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F03EB286-F215-4A1A-9403-82239524781F}|PatientStatus.Infrastructure\\PatientStatus.Infrastructure.csproj|solutionrelative:patientstatus.infrastructure\\ipatientstatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F03EB286-F215-4A1A-9403-82239524781F}|PatientStatus.Infrastructure\\PatientStatus.Infrastructure.csproj|c:\\code\\patientstatus\\patientstatus.infrastructure\\patientstatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F03EB286-F215-4A1A-9403-82239524781F}|PatientStatus.Infrastructure\\PatientStatus.Infrastructure.csproj|solutionrelative:patientstatus.infrastructure\\patientstatusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonRequest.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.API\\PersonRequest.cs",
+              "RelativeDocumentMoniker": "PatientStatus.API\\PersonRequest.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.API\\PersonRequest.cs",
+              "RelativeToolTip": "PatientStatus.API\\PersonRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T18:06:48.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPatientStatusService.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.Infrastructure\\IPatientStatusService.cs",
+              "RelativeDocumentMoniker": "PatientStatus.Infrastructure\\IPatientStatusService.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.Infrastructure\\IPatientStatusService.cs",
+              "RelativeToolTip": "PatientStatus.Infrastructure\\IPatientStatusService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T17:21:37.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPatientStatusRepository.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.Repo\\IPatientStatusRepository.cs",
+              "RelativeDocumentMoniker": "PatientStatus.Repo\\IPatientStatusRepository.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.Repo\\IPatientStatusRepository.cs",
+              "RelativeToolTip": "PatientStatus.Repo\\IPatientStatusRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T17:14:57.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientStatusRepository.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.Repo\\PatientStatusRepository.cs",
+              "RelativeDocumentMoniker": "PatientStatus.Repo\\PatientStatusRepository.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.Repo\\PatientStatusRepository.cs",
+              "RelativeToolTip": "PatientStatus.Repo\\PatientStatusRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T17:11:41.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.API\\Program.cs",
+              "RelativeDocumentMoniker": "PatientStatus.API\\Program.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.API\\Program.cs",
+              "RelativeToolTip": "PatientStatus.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T16:00:56.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PatientStatusService.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.Infrastructure\\PatientStatusService.cs",
+              "RelativeDocumentMoniker": "PatientStatus.Infrastructure\\PatientStatusService.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.Infrastructure\\PatientStatusService.cs",
+              "RelativeToolTip": "PatientStatus.Infrastructure\\PatientStatusService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T15:01:11.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\code\\PatientStatus\\PatientStatus.API\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "PatientStatus.API\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\code\\PatientStatus\\PatientStatus.API\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "PatientStatus.API\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T15:00:26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

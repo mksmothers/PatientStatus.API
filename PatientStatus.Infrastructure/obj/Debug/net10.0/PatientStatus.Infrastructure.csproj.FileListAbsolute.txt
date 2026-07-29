@@ -1,0 +1,15 @@
+C:\code\PatientStatus\PatientStatus.Infrastructure\bin\Debug\net10.0\PatientStatus.Infrastructure.deps.json
+C:\code\PatientStatus\PatientStatus.Infrastructure\bin\Debug\net10.0\PatientStatus.Infrastructure.dll
+C:\code\PatientStatus\PatientStatus.Infrastructure\bin\Debug\net10.0\PatientStatus.Infrastructure.pdb
+C:\code\PatientStatus\PatientStatus.Infrastructure\bin\Debug\net10.0\PatientStatus.Repo.dll
+C:\code\PatientStatus\PatientStatus.Infrastructure\bin\Debug\net10.0\PatientStatus.Repo.pdb
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.csproj.AssemblyReference.cache
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.AssemblyInfoInputs.cache
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.AssemblyInfo.cs
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.csproj.CoreCompileInputs.cache
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientS.CF7AC391.Up2Date
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.dll
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\refint\PatientStatus.Infrastructure.dll
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\PatientStatus.Infrastructure.pdb
+C:\code\PatientStatus\PatientStatus.Infrastructure\obj\Debug\net10.0\ref\PatientStatus.Infrastructure.dll

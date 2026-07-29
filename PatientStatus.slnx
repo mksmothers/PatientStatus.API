@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PatientStatus.API/PatientStatus.API.csproj" Id="d771c503-12e8-4b86-b2e5-e67b5f73c8a7" />
+  <Project Path="PatientStatus.Infrastructure/PatientStatus.Infrastructure.csproj" Id="f03eb286-f215-4a1a-9403-82239524781f" />
+  <Project Path="PatientStatus.Repo/PatientStatus.Repo.csproj" Id="b12ac3d9-6a0a-4be9-a34c-7fc2c9a4446d" />
+</Solution>
